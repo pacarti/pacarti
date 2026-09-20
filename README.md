@@ -1,7 +1,7 @@
 ## Hi there. I'm Artur 👋
 
 * 🔭 Interested in developing scripts that automatize the tasks & creating and customizing websites
-* 🌱 Currently developing my Python skills :)
+* 🌱 Currently developing my Python & Frontend skills 🙂
 * 📔 Bachelor of Engineering in Technical IT & Telecommunications
 * 🐧 GNU/Linux user & enthusiast<br><br>
 * 📫 [E-mail address](mailto:apaciorkowski@protonmail.com) to contact
